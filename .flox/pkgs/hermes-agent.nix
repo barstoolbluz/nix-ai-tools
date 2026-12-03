@@ -14,8 +14,8 @@
   gcc-unwrapped,
 }:
 let
-  upstreamVersion = "0.23.5";
-  tag = "0.23.5";
+  upstreamVersion = "0.23.6";
+  tag = "0.23.6";
   version = "${upstreamVersion}+57cbb83";
 
   bootstrap = ''
