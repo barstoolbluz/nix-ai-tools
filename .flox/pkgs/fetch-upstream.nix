@@ -5,6 +5,6 @@
 fetchFromGitHub {
   owner = "numtide";
   repo = "llm-agents.nix";
-  rev = "2bc8d3a15ef31587a65e7e3804a087eac103b169";
-  hash = "sha256-Y/M9Gz/HSZfmsW3wlGARfJe+W9x+XY3osBjzOyGcAtw=";
+  rev = "58a16a31ac76f5b75393c8351f836236ea570650";
+  hash = "sha256-/B+y7dI1eHfbuZ7MEiYqpQCgeBhGR4QiaCD9+ceXsrM=";
 }
