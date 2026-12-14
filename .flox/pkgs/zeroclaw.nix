@@ -6,7 +6,7 @@
   gcc-unwrapped,
 }:
 let
-  version = "0.9.0";
+  version = "0.9.1";
 
   platformMap = {
     "x86_64-linux" = "x86_64-unknown-linux-gnu";
@@ -17,9 +17,9 @@ let
   currentPlatform = platformMap.${stdenv.hostPlatform.system} or (throw "Unsupported system: ${stdenv.hostPlatform.system}");
 
   sources = {
-    "x86_64-linux" = "sha256-zpzf09QZ/y7maLB0HUzqQerunGN8b1kMP68+N7ZQfbk=";
-    "aarch64-linux" = "sha256-8ayForLTWUO8xO9lH4+Z9HkFuhD/LG2yS0vdn/91gI0=";
-    "aarch64-darwin" = "sha256-xvFeVrq9uEk1E1VRtFYrPyxO8gFJ+rPYq1ccTLOuhCI=";
+    "x86_64-linux" = "sha256-lw4v4PLtt9P+W7drI1QON+afE/0g+RCZYAOtNhWx1ug=";
+    "aarch64-linux" = "sha256-+lgDqsrw/2X/aP4aGUD/rt1ekGX64KOLmekKKrRqDiY=";
+    "aarch64-darwin" = "sha256-l1lEeRkbUOC0e2s9tvfnrDrYErmCp5qCqMdZaxZjCcA=";
   };
 in
 stdenv.mkDerivation {
