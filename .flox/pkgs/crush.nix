@@ -18,13 +18,13 @@ let
 in
 buildGoModuleWithGo1261 rec {
   pname = "crush";
-  version = "1.0.0";
+  version = "1.1.0";
 
   src = fetchFromGitHub {
     owner = "charmbracelet";
     repo = "crush";
     rev = "v${version}";
-    hash = "sha256-WKKrlJgNKlQKR2Z3tD1A3vF1s3Wx6YwywNa6pwGPzvc=";
+    hash = "sha256-tVsrCaLBC9WyMbx5wJ4CCxOiLo05RfGxAoti/SrNvG8=";
   };
 
   vendorHash = "sha256-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=";
