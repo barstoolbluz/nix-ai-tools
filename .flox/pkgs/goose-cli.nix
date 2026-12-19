@@ -7,25 +7,25 @@
   xorg,
 }:
 let
-  version = "1.63.0";
+  version = "1.64.0";
 
   # Map Nix platforms to Goose platform naming
   platformMap = {
     "x86_64-linux" = {
       url = "https://github.com/block/goose/releases/download/v${version}/goose-x86_64-unknown-linux-gnu.tar.bz2";
-      hash = "sha256-DQWQf8J0E+dMmxzebVOjdWrv+sbyzsoX6xYecDCk6m4=";
+      hash = "sha256-YNGKvnqTo4tJhhkuMX4RNGdhxNJaW9b6+DGh/DJG9K0=";
     };
     "aarch64-linux" = {
       url = "https://github.com/block/goose/releases/download/v${version}/goose-aarch64-unknown-linux-gnu.tar.bz2";
-      hash = "sha256-1g0jcOedNcxgIyyD818wpugHmKm6Gan59k9MIxIlRkw=";
+      hash = "sha256-Akn5MuQBjWmJ5qtTM8T7/GyIbh4v/+nyUGEACHN9oPI=";
     };
     "x86_64-darwin" = {
       url = "https://github.com/block/goose/releases/download/v${version}/goose-x86_64-apple-darwin.tar.bz2";
-      hash = "sha256-DY+Rz80kAVNs7NgktiGcZMm6WAgwu/qlhBjoODNu7ow=";
+      hash = "sha256-12HUr5/cmttUSnz1I/l+Z9ASAATwjlkITaiokVlCr84=";
     };
     "aarch64-darwin" = {
       url = "https://github.com/block/goose/releases/download/v${version}/goose-aarch64-apple-darwin.tar.bz2";
-      hash = "sha256-MhQjm8UWwrTOkbk2LT2cw5No5h4Kr+hB6BgiRKv1dh4=";
+      hash = "sha256-ub2Mhhjg09CXhsVB+A/KArIOBeG2K5OPPY1Vjw67ykw=";
     };
   };
 
