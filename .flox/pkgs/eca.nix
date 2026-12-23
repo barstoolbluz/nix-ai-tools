@@ -5,7 +5,7 @@
   unzip,
 }:
 let
-  version = "0.180.0";
+  version = "0.184.2";
 
   # Map Nix platforms to ECA release naming
   platformMap = {
@@ -19,10 +19,10 @@ let
 
   # Source hashes for each platform
   sources = {
-    "x86_64-linux" = "sha256-8gsCkeUV0XYZ4z4W8dAfBcHqxPZPeMx8SibiI9krELY=";
-    "aarch64-linux" = "sha256-1s957lKDcaEMEptjONYIYTSWzkhV6TbmvE70f+DvzW0=";
-    "x86_64-darwin" = "sha256-vSyZ8uDpbcbjztHWpyNZnyfaiebygMOTn9NRg65kHLI=";
-    "aarch64-darwin" = "sha256-OskZZHdzWzH1z115rJyQOLy6j0AItn0ypydQtlr6Dho=";
+    "x86_64-linux" = "sha256-vvDiulcAFpGD10MQGknyN50y3h2j44wcjt3fLmaBAFw=";
+    "aarch64-linux" = "sha256-t6ZmdLd5C1mGXFgOavqOtN4vWeX5io5nc5v5P0a90tI=";
+    "x86_64-darwin" = "sha256-TxVWlInRA8OyhGyXpHR6M7eYIUT2TCDkH/02Ki+KgRg=";
+    "aarch64-darwin" = "sha256-1LfUmRIQ8kXfBvsFLWGgiVrhqwtgl/8qskfVm9SW7rE=";
   };
 in
 stdenv.mkDerivation {
